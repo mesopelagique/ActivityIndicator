@@ -4,6 +4,8 @@
 
 Built on [Hero](https://github.com/mesopelagique/Hero) (`cs.hero`).
 
+https://github.com/user-attachments/assets/1e597932-884d-47e0-83c0-81aa2d4df51a
+
 ## Run it
 
 Open the project — `On Startup` opens the gallery, and all eight loop at once. **Stop** parks them back at rest.
